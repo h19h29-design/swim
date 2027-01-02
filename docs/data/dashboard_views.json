@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02 08:18:42 KST",
+  "generated_at": "2027-01-02 14:05:46 KST",
   "reference_date": "2026-11-07",
   "dashboard_date_floor": "2026-03-01",
   "dashboard_window": {
@@ -253,7 +253,7 @@
         }
       }
     },
-    "generated_at": "2027-01-02 08:18:42 KST",
+    "generated_at": "2027-01-02 14:05:46 KST",
     "date_range": {
       "start": "2026-03-01",
       "end": "2026-04-25"
